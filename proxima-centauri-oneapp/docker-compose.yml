@@ -1,0 +1,31 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: proxima-centauri-oneapp_web_1
+      APP_PORT: "3000"
+
+  web:
+    image: ghcr.io/mr-sunglasses/oneapp:1.0.0@sha256:c526296886f06fa79fe8e0b2384b332dbf0cec34515c03d98b2673025db7b585
+    user: "1000:1000"
+    restart: on-failure
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /app/.next/cache
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      - SERVER_TOOLS=on
+      - AUTH_MODE=none
+      - AUTH_SCOPE=server-tools
+      - TRUST_PROXY_HOPS=1
+      - ALLOW_PRIVATE_TARGETS=false
+      - ALLOW_ABUSE_TOOLS=false
+      - DATA_DIR=/data
+      - LOG_LEVEL=info
