@@ -5,9 +5,10 @@ services:
     environment:
       APP_HOST: proxima-centauri-oneapp_web_1
       APP_PORT: "3000"
+      PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/mr-sunglasses/oneapp:1.0.0@sha256:c526296886f06fa79fe8e0b2384b332dbf0cec34515c03d98b2673025db7b585
+    image: ghcr.io/mr-sunglasses/oneapp:1.0.1@sha256:3b6ecc6fabd95294e6f8dfc9f4a550b5fa36fd9c665a2a8d38c286df4b438026
     user: "1000:1000"
     restart: on-failure
     read_only: true

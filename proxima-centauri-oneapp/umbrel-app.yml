@@ -4,20 +4,22 @@ storage:
   dataRoot: data
 category: files
 name: OneApp
-version: "1.0.0"
+version: "1.0.1"
 tagline: A private, mobile-first toolbox with 100 everyday tools
 description: >-
   OneApp is a self-hosted, mobile-first toolbox with 100 small everyday tools in one installable web app. Most tools run entirely in your browser, so your files and text never leave your device. A few optional server tools add DNS and domain lookups, SSL and HTTP checks, link previews, currency rates and an encrypted pastebin.
 
 
-  No OneApp account is needed. The app is protected by your Umbrel login, and its data stays on your Umbrel in the app's data folder. The URL shortener and file drop are disabled by default, and encrypted pastes store only unreadable ciphertext.
+  No OneApp account is needed. This app is served without Umbrel login so it can be exposed through a reverse proxy or Cloudflare Tunnel; anyone who can reach the URL can use the tools, including the server-side lookups, which are rate-limited and blocked from private network targets. Its data stays on your Umbrel in the app's data folder. The URL shortener and file drop remain disabled, and encrypted pastes store only unreadable ciphertext.
 
 
   Some browser features, including camera access, clipboard paste, Web Crypto and installing OneApp as a home-screen app, require a secure HTTPS connection. umbrelOS 2.0 can serve apps over HTTPS; over plain HTTP these features are unavailable or limited.
 
 
   Includes text, JSON, Base64, hashing and password tools; QR and barcode generators and scanners; image editors and converters; PDF merge, split, edit and sign tools; ZIP archives; media conversion; calculators and converters; and server-side DNS, certificate, HTTP, link-preview and currency lookups.
-releaseNotes: ""
+releaseNotes: >-
+  Fixed a transient duplicate tool mount caused by streamed Suspense boundaries racing hydration, and added navigation pending feedback (per-link pending state and a delayed top progress bar, reduced-motion aware).
+  Umbrel login is now disabled for this app so it can be used behind Cloudflare Tunnel.
 
 developer: Kanishk Pachauri
 website: https://github.com/Mr-Sunglasses/oneapp
@@ -34,4 +36,4 @@ defaultPassword: ""
 
 submitter: Kanishk Pachauri
 submission: https://github.com/Mr-Sunglasses/oneapp
-icon: "https://raw.githubusercontent.com/Mr-Sunglasses/oneapp/v1.0.0/public/icons/icon-512.png"
+icon: "https://raw.githubusercontent.com/Mr-Sunglasses/oneapp/v1.0.1/public/icons/icon-512.png"
