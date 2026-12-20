@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/mr-sunglasses/oneapp:1.1.0@sha256:3c5bfe2b70d88a2fafefaa141d4df782ac9c83188e6fe08d5b76a3154a9319bd
+    image: ghcr.io/mr-sunglasses/oneapp:1.2.0@sha256:03c36a7eb6bc0fc14297514cdd612d596bbc9f31261484cb44b62d1c6a405af8
     user: "1000:1000"
     restart: on-failure
     read_only: true
