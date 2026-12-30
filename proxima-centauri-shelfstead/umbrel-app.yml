@@ -11,13 +11,13 @@ environment:
       Your time zone, such as Europe/Berlin. Only needed if you limit downloads to certain hours.
 category: files
 name: Shelfstead
-version: "1.2.0"
-tagline: Find and download Wikipedia and more for Kiwix
+version: "1.2.0-patch.1"
+tagline: Download Wikipedia and more, and read it offline
 description: >-
-  Shelfstead fills your Kiwix with books: Wikipedia, Project Gutenberg, iFixit repair guides, Stack Exchange and thousands more, to read without the internet.
+  Shelfstead brings Wikipedia, Project Gutenberg, iFixit repair guides, Stack Exchange and thousands more to your Umbrel, to read without the internet.
 
 
-  Search for a topic, press Download, and Shelfstead saves the file to your Downloads folder, where Kiwix reads it.
+  Search for a topic, press Download, and then Read. The Kiwix reader is included, so you don't need to install the Kiwix app. Books are saved in your Downloads folder.
 
 
   - Search thousands of free books by topic, language and size
@@ -29,15 +29,18 @@ description: >-
   - Add files from links or the Internet Archive
 
 
-  ⚠️ Kiwix only finds new books when it starts. After a download, restart Kiwix: right-click its icon and choose Restart.
+  ⚠️ The reader opens on its own port, 8900, without the Umbrel login. Anyone in your network can read your books there, but not change or delete them.
 
 
   ⚠️ Deleting a book in Shelfstead also deletes the file from your Downloads folder.
-releaseNotes: ""
+releaseNotes: >-
+  The Kiwix reader is now included. New books can be read as soon as they are downloaded, without restarting anything.
+
+
+  Shelfstead no longer needs the separate Kiwix app, so you can uninstall it if you don't use it for anything else. Your books stay in the Downloads folder.
 developer: HomeLabs HQ
 website: https://github.com/homelabshq/shelfstead
-dependencies:
-  - kiwix
+dependencies: []
 permissions:
   - STORAGE_DOWNLOADS
 repo: https://github.com/homelabshq/shelfstead
