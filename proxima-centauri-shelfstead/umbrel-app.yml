@@ -1,0 +1,56 @@
+manifestVersion: 1
+id: proxima-centauri-shelfstead
+storage:
+  dataRoot: data
+environment:
+  - name: TZ
+    services:
+      - web
+    default: UTC
+    note: >-
+      Your time zone, such as Europe/Berlin. Only needed if you limit downloads to certain hours.
+category: files
+name: Shelfstead
+version: "1.2.0"
+tagline: Find and download Wikipedia and more for Kiwix
+description: >-
+  Shelfstead fills your Kiwix with books: Wikipedia, Project Gutenberg, iFixit repair guides, Stack Exchange and thousands more, to read without the internet.
+
+
+  Search for a topic, press Download, and Shelfstead saves the file to your Downloads folder, where Kiwix reads it.
+
+
+  - Search thousands of free books by topic, language and size
+
+  - Downloads use the fastest servers, and continue after an interruption
+
+  - See when a book has a newer version, or have it updated on its own
+
+  - Add files from links or the Internet Archive
+
+
+  ⚠️ Kiwix only finds new books when it starts. After a download, restart Kiwix: right-click its icon and choose Restart.
+
+
+  ⚠️ Deleting a book in Shelfstead also deletes the file from your Downloads folder.
+releaseNotes: ""
+developer: HomeLabs HQ
+website: https://github.com/homelabshq/shelfstead
+dependencies:
+  - kiwix
+permissions:
+  - STORAGE_DOWNLOADS
+repo: https://github.com/homelabshq/shelfstead
+support: https://github.com/homelabshq/shelfstead/issues
+port: 8897
+icon: https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/public/images/icon-512.png
+gallery:
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/00-browse.png
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/01-downloads.png
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/02-library.png
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/03-settings.png
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: Kanishk Pachauri
+submission: https://github.com/homelabshq/shelfstead

@@ -1,0 +1,19 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: proxima-centauri-shelfstead_web_1
+      APP_PORT: 3000
+
+  web:
+    image: ghcr.io/homelabshq/shelfstead:1.2.0@sha256:ab744e919bc3174ea45b950d236b248e66bea940890cdce107d03ac5faa2588d
+    user: "1000:1000"
+    restart: on-failure
+    environment:
+      # Port of the Kiwix app, which the Read buttons open
+      KIWIX_PORT: 8898
+      TZ: UTC
+    volumes:
+      - ${APP_DATA_DIR}/data/app:/app/data
+      - ${UMBREL_ROOT}/data/storage/downloads:/app/zim-files
