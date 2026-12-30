@@ -11,7 +11,7 @@ environment:
       Your time zone, such as Europe/Berlin. Only needed if you limit downloads to certain hours.
 category: files
 name: Shelfstead
-version: "1.2.0-patch.1"
+version: "1.3.0"
 tagline: Download Wikipedia and more, and read it offline
 description: >-
   Shelfstead brings Wikipedia, Project Gutenberg, iFixit repair guides, Stack Exchange and thousands more to your Umbrel, to read without the internet.
@@ -29,15 +29,12 @@ description: >-
   - Add files from links or the Internet Archive
 
 
-  ⚠️ The reader opens on its own port, 8900, without the Umbrel login. Anyone in your network can read your books there, but not change or delete them.
-
-
   ⚠️ Deleting a book in Shelfstead also deletes the file from your Downloads folder.
 releaseNotes: >-
-  The Kiwix reader is now included. New books can be read as soon as they are downloaded, without restarting anything.
+  Your books are now behind the Umbrel login too. Only people who are logged in to your Umbrel can open the reader.
 
 
-  Shelfstead no longer needs the separate Kiwix app, so you can uninstall it if you don't use it for anything else. Your books stay in the Downloads folder.
+  Full release notes: https://github.com/homelabshq/shelfstead/releases/tag/v1.3.0
 developer: HomeLabs HQ
 website: https://github.com/homelabshq/shelfstead
 dependencies: []
@@ -46,12 +43,12 @@ permissions:
 repo: https://github.com/homelabshq/shelfstead
 support: https://github.com/homelabshq/shelfstead/issues
 port: 8897
-icon: https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/public/images/icon-512.png
+icon: https://raw.githubusercontent.com/homelabshq/shelfstead/v1.3.0/public/images/icon-512.png
 gallery:
-  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/00-browse.png
-  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/01-downloads.png
-  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/02-library.png
-  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.2.0/screenshots/03-settings.png
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.3.0/screenshots/00-browse.png
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.3.0/screenshots/01-downloads.png
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.3.0/screenshots/02-library.png
+  - https://raw.githubusercontent.com/homelabshq/shelfstead/v1.3.0/screenshots/03-settings.png
 path: ""
 defaultUsername: ""
 defaultPassword: ""
